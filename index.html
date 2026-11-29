@@ -2,108 +2,53 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Roblox developer portfolio featuring Luau scripting, gameplay systems, and UI design." />
-    <meta name="theme-color" content="#090c0a" />
-    <meta property="og:title" content="nyxzs.dev // Roblox Developer" />
-    <meta property="og:description" content="Roblox development, Luau scripting, UI, and gameplay systems." />
-    <meta property="og:type" content="website" />
-    <title>nyxzs.dev // Roblox Developer</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#070914" />
+    <meta name="description" content="notnyxzs — Roblox developer portfolio" />
+    <title>notnyxzs — Roblox Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --ink:#eef0ff; --muted:#99a0bd; --lime:#b7ff54; --violet:#936bff; --night:#070914; --panel:#0e1122; }
+      *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--night);color:var(--ink);font-family:"Space Grotesk",sans-serif;overflow-x:hidden}
+      .grid{position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:linear-gradient(rgba(150,164,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(150,164,255,.055) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(to bottom,#000 0%,transparent 90%)}
+      nav{height:76px;display:flex;align-items:center;justify-content:space-between;max-width:1200px;margin:auto;padding:0 28px;position:relative;z-index:2}.brand{font:500 14px "DM Mono";letter-spacing:.08em;color:var(--lime)}.navlink{font-size:14px;color:var(--muted);text-decoration:none;border:1px solid #2a3049;padding:10px 14px;border-radius:999px;transition:.2s}.navlink:hover{color:var(--ink);border-color:var(--lime)}
+      .hero{min-height:calc(100vh - 76px);max-width:1200px;margin:auto;padding:70px 28px 90px;display:grid;place-items:center;text-align:center;position:relative}.orbit{position:absolute;width:min(70vw,620px);aspect-ratio:1;border:1px solid rgba(183,255,84,.17);border-radius:50%;box-shadow:0 0 110px rgba(105,77,255,.1)}.orbit:before,.orbit:after{content:"";position:absolute;border-radius:50%;background:var(--lime);box-shadow:0 0 20px var(--lime)}.orbit:before{width:9px;height:9px;left:7%;top:21%}.orbit:after{width:6px;height:6px;right:12%;bottom:18%;background:var(--violet);box-shadow:0 0 22px var(--violet)}.hero-content{position:relative;z-index:1}.eyebrow{font:500 13px "DM Mono";letter-spacing:.14em;color:var(--lime);text-transform:uppercase;margin:0 0 24px}.hero h1{font-size:clamp(58px,11vw,148px);line-height:.82;letter-spacing:-.075em;margin:0;font-weight:700}.hero h1 span{display:block;color:transparent;-webkit-text-stroke:1px rgba(238,240,255,.72)}.intro{max-width:480px;margin:30px auto 34px;color:var(--muted);font-size:18px;line-height:1.55}.pills{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}.pill{padding:10px 14px;border-radius:999px;background:rgba(14,17,34,.9);border:1px solid #282e49;color:#d8dcf4;font:500 13px "DM Mono"}.visit{background:var(--lime);border-color:var(--lime);color:#0a1002}.scrollcue{position:absolute;bottom:24px;font:12px "DM Mono";letter-spacing:.1em;color:var(--muted);text-transform:uppercase;animation:bob 2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(7px)}}
+      main{position:relative;z-index:1}.about{max-width:1120px;margin:auto;padding:115px 28px 96px;display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;border-top:1px solid #232943}.section-tag{font:500 13px "DM Mono";color:var(--lime);letter-spacing:.12em;text-transform:uppercase}.about h2{font-size:clamp(44px,6vw,76px);letter-spacing:-.06em;line-height:.9;margin:14px 0 0}.about-copy{font-size:clamp(20px,2.4vw,30px);line-height:1.3;letter-spacing:-.02em;margin:2px 0 28px}.about-copy b{color:var(--lime);font-weight:500}.note{color:var(--muted);font-size:16px;line-height:1.65;max-width:530px}.skills{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.skill{font:14px "DM Mono";padding:11px 14px;border:1px solid #333a5a;border-radius:7px;background:#0b0e1c}
+      .footer{max-width:1120px;padding:28px;margin:auto;border-top:1px solid #232943;display:flex;justify-content:space-between;color:var(--muted);font:12px "DM Mono"}@media(max-width:680px){nav{padding:0 18px}.hero{padding:45px 18px 80px}.hero h1{font-size:20vw}.about{padding:76px 22px;grid-template-columns:1fr;gap:32px}.footer{margin:0 22px;padding:22px 0}.orbit{width:100vw}.intro{font-size:16px}}
+      /* Refined visual direction */
+      body{background:#090a0e;color:#f4f3ed}.grid{opacity:.18;background-size:72px 72px}.brand{color:#f4f3ed;font-weight:500}.brand:before{content:'✳';color:#d5ff51;margin-right:10px;font-size:22px;vertical-align:middle}.navlink{color:#e4e5db;border-color:#44483b;padding:12px 20px}.hero{min-height:calc(100vh - 76px);text-align:left;display:flex;align-items:center;padding-top:35px;padding-bottom:100px}.hero-content{width:100%}.eyebrow{color:#d5ff51;letter-spacing:.2em;margin-bottom:30px}.hero h1{font-size:clamp(64px,11.5vw,154px);line-height:.88;max-width:1000px;letter-spacing:-.075em}.hero h1 span{color:#d5ff51;-webkit-text-stroke:0}.intro{margin:34px 0;color:#a7aa9e;max-width:430px}.pills{justify-content:flex-start}.pill{border-radius:4px;background:#151810;border-color:#343b27}.visit{background:#d5ff51;border-color:#d5ff51;color:#121708}.orbit{right:5%;top:14%;width:min(36vw,450px);border-color:rgba(213,255,81,.25);box-shadow:0 0 100px rgba(180,255,50,.09),inset 0 0 90px rgba(180,255,50,.04)}.orbit:before{background:#d5ff51}.orbit:after{background:#d5ff51}.scrollcue{right:28px;bottom:34px;color:#d5ff51;text-decoration:none}.about{max-width:100%;padding:130px max(28px,calc((100vw - 1144px)/2));background:#d5ff51;color:#11150a;border:0;gap:90px}.section-tag{color:#404b2a}.about h2{font-size:clamp(52px,7vw,96px)}.about h2 i{font-style:normal;color:#5b702b}.about-copy{font-size:clamp(25px,3vw,38px);font-weight:500}.about-copy b{color:#11150a;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}.note{color:#465132}.skill{color:#1d2810;border-color:#97b449;background:transparent}.footer{max-width:none;padding:35px max(28px,calc((100vw - 1144px)/2));border-color:#30332b;color:#a9ad9d}.scrollcue:before{content:'↓';font-size:20px;margin-right:12px}.hero:after{content:'CREATIVE / DEVELOPMENT / ROBLOX';position:absolute;right:28px;top:48%;writing-mode:vertical-rl;color:#777e68;font:11px 'DM Mono';letter-spacing:.15em}@media(max-width:680px){.hero{align-items:center}.hero h1{font-size:18vw}.orbit{width:76vw;right:-25%;top:18%}.hero:after{display:none}.about{padding:80px 22px;gap:35px}.footer{margin:0;padding:25px 22px}.scrollcue{right:20px}}
+      :root{--lime:#bea8ff;--violet:#9f83ed;--night:#0b0b10;--muted:#a9a6b5}body{background:#0b0b10;color:#f5f3f8}.grid{opacity:.1}.brand:before{color:#bea8ff}.hero{min-height:720px}.hero h1{font-size:clamp(64px,10vw,130px);line-height:.95}.hero h1 span{color:#bea8ff}.eyebrow,.scrollcue{color:#bea8ff}.visit{background:#bea8ff;border-color:#bea8ff;color:#171020}.orbit{border-color:#b59afa44;box-shadow:0 0 120px #9173dd20,inset 0 0 100px #9173dd10}.orbit:before,.orbit:after{background:#bea8ff;box-shadow:0 0 20px #bea8ff}.about{background:#15141c;color:#f5f3f8;border-top:1px solid #ffffff1a}.section-tag{color:#bea8ff}.about h2 i{color:#bea8ff}.about-copy b{color:#bea8ff;text-decoration:none}.note{color:#aaa6b8}.skill{color:#e5dff2;border-color:#ffffff24;background:#ffffff08}.footer{border-color:#ffffff18}.navlink:hover{border-color:#bea8ff}.hero:after{color:#817c90}.navlinks{display:flex;gap:10px}.experiences{max-width:1120px;margin:auto;padding:100px 28px}.experiences h2{font-size:clamp(42px,6vw,68px);letter-spacing:-.06em;margin:15px 0}.experience-card{border:1px solid #ffffff20;background:#15141c;border-radius:14px;padding:28px;margin-top:32px;max-width:700px}.experience-card p{color:#aaa6b8;line-height:1.7;margin-bottom:0}@media(max-width:680px){.navlinks{gap:5px}.navlink{font-size:12px;padding:10px}.experiences{padding:70px 22px}}
+      /* Portfolio refresh */
+      body{background:#08090e;color:#f3f2f8}.grid{opacity:.12;background-size:64px 64px}.brand{font-size:15px;color:#f7f5ff}.brand:before{content:'N';display:inline-grid;place-items:center;width:32px;height:32px;margin-right:12px;border-radius:9px;background:#b7a0ff;color:#100d19;font:700 16px 'Space Grotesk';vertical-align:middle}nav{max-width:1320px;height:88px;border-bottom:1px solid #ffffff12}.navlinks{align-items:center}.navlink{border-color:#ffffff1d;color:#c3bfce;font-size:13px;padding:11px 16px}.navlink:hover{color:#fff;background:#ffffff0b}.hero{max-width:1320px;min-height:calc(100vh - 88px);padding:100px 28px 130px}.hero h1{font-size:clamp(68px,10vw,140px);line-height:.92;letter-spacing:-.07em}.hero h1 span{color:#c5b5ff}.eyebrow{font-size:12px;letter-spacing:.18em}.intro{font-size:19px;line-height:1.7;color:#a8a5b6;max-width:490px}.pill{padding:13px 17px;border-radius:8px;background:#171520;border-color:#ffffff1a}.visit{background:#bca8ff;color:#181225;border-color:#bca8ff}.orbit{width:min(38vw,480px);right:5%;top:13%;background:radial-gradient(circle,#a78bfa20,transparent 65%);border-color:#bca8ff30;box-shadow:0 0 120px #9978f51b}.hero:after{content:'ROBLOX / SCRIPTING / UI';color:#81798e}.scrollcue{font-size:12px}.about{padding:140px max(28px,calc((100vw - 1200px)/2));background:#111018;gap:90px}.about h2{font-size:clamp(52px,6vw,84px);line-height:.98}.about-copy{line-height:1.35}.note{line-height:1.8}.skills{gap:8px}.skill{border-radius:999px;padding:11px 16px;font-size:13px}.experiences{max-width:1256px;padding:110px 28px}.experiences h2{font-size:clamp(48px,6vw,76px);line-height:1}.experience-card{background:linear-gradient(135deg,#191822,#111117);border:1px solid #ffffff16;border-radius:20px;padding:32px;box-shadow:0 18px 60px #0003}.experience-card strong{font-size:22px;letter-spacing:-.03em}.experience-card img{aspect-ratio:16/10;object-fit:cover;border-radius:12px!important;border:1px solid #ffffff18}.experience-card h3{font-size:32px!important;letter-spacing:-.04em}.experience-card p{font-size:16px;line-height:1.75}.section-tag{font-size:12px;letter-spacing:.16em;color:#bba4ff}.footer{background:#0b0b10}.navlinks button{white-space:nowrap}@media(max-width:800px){nav{height:auto;min-height:80px;gap:18px;flex-wrap:wrap;padding:20px}.navlinks{flex-wrap:wrap}.hero{min-height:720px}.hero h1{font-size:clamp(54px,13vw,90px)}.about{padding:90px 22px;gap:35px}.experiences{padding:80px 22px}.experience-card{padding:20px}.orbit{width:70vw;right:-20%;top:12%}}
+    </style>
   </head>
-  <body data-theme="blue">
-    <a class="skip-link" href="#about-panel">Skip to portfolio</a>
-
-    <div class="app-shell">
-      <header class="topbar">
-        <a class="brand" href="#about-panel" aria-label="Portfolio home">
-          <span class="brand-glyph">&gt;_</span>
-          <span>nyxzs.dev</span>
-        </a>
-        <div class="topbar-meta" aria-label="Portfolio status">
-          <span><i class="status-light"></i> AVAILABLE</span>
-          <span class="hide-small">ROBLOX_DEV</span>
-          <time data-clock>00:00:00</time>
-        </div>
-      </header>
-
-      <main class="terminal-panel">
-        <div class="tabbar" aria-hidden="true">
-          <div class="terminal-tab"><span>&gt;_</span> portfolio <i>×</i></div>
-          <button type="button" class="new-tab" tabindex="-1">+</button>
-        </div>
-
-        <section class="terminal" aria-label="Roblox developer portfolio">
-          <div class="terminal-history">
-            <div class="welcome output-block">
-              <pre class="ascii" aria-label="RBX monogram">██████╗ ██████╗ ██╗  ██╗
-██╔══██╗██╔══██╗╚██╗██╔╝
-██████╔╝██████╔╝ ╚███╔╝
-██╔══██╗██╔══██╗ ██╔██╗
-██║  ██║██████╔╝██╔╝ ██╗
-╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═╝</pre>
-              <div class="welcome-copy">
-                <p class="system-line">ROBLOX DEV PORTFOLIO <span>[READY]</span></p>
-                <h1><span data-profile="name">notnyxzs</span><span class="cursor-block" aria-hidden="true"></span></h1>
-                <p data-profile="summary">What you ask, I deliver.</p>
-                <p class="muted">Roblox development, Luau scripting, UI, and gameplay systems.</p>
-                <div class="profile-metrics" aria-label="Portfolio statistics">
-                  <div class="metric-card">
-                    <strong data-profile="visits">3M+</strong>
-                    <span>visits</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <section class="portfolio-tabs" aria-label="Portfolio information">
-              <div class="public-tab-list" role="tablist" aria-label="Portfolio sections">
-                <button type="button" role="tab" aria-selected="true" aria-controls="about-panel" id="about-tab" class="is-active" data-public-tab="about"><span>01</span> About Me</button>
-                <button type="button" role="tab" aria-selected="false" aria-controls="work-panel" id="work-tab" data-public-tab="work"><span>02</span> What I Do</button>
-                <button type="button" role="tab" aria-selected="false" aria-controls="contact-panel" id="contact-tab" data-public-tab="contact"><span>03</span> Contact</button>
-              </div>
-
-              <div class="public-tab-panel is-active" role="tabpanel" id="about-panel" aria-labelledby="about-tab" data-public-panel="about">
-                <p class="tab-kicker">PLAYER_PROFILE</p>
-                <h2>About Me</h2>
-                <p>I’m <strong data-profile="name">notnyxzs</strong>, a <span data-profile="role">UI/UX &amp; Scripter</span> creating experiences on Roblox.</p>
-                <p data-profile="summary">What you ask, I deliver.</p>
-              </div>
-
-              <div class="public-tab-panel" role="tabpanel" id="work-panel" aria-labelledby="work-tab" data-public-panel="work" hidden>
-                <p class="tab-kicker">SERVICES_MODULE</p>
-                <h2>What I Do</h2>
-                <div class="work-grid">
-                  <article><span>01</span><h3>Luau Scripting</h3><p>Clean, reusable scripts and modules built for Roblox Studio.</p></article>
-                  <article><span>02</span><h3>UI &amp; UX</h3><p>Responsive interfaces, menus, HUDs, animations, and player feedback.</p></article>
-                  <article><span>03</span><h3>Game Systems</h3><p>Gameplay mechanics, data systems, tools, and server-side logic.</p></article>
-                </div>
-              </div>
-
-              <div class="public-tab-panel" role="tabpanel" id="contact-panel" aria-labelledby="contact-tab" data-public-panel="contact" hidden>
-                <p class="tab-kicker">CONTACT.TXT</p>
-                <h2>Contact</h2>
-                <div class="command-grid contact-grid">
-                  <a class="command-card" data-profile-link="email"><strong>Email</strong><span data-profile="email">hipolice36@gmail.com</span></a>
-                  <a class="command-card" data-profile-link="github" target="_blank" rel="noreferrer"><strong>GitHub</strong><span>View profile</span></a>
-                </div>
-              </div>
-            </section>
-          </div>
-        </section>
-      </main>
-
-      <footer class="statusbar">
-        <div><span>⑂ main</span><span>✓ online</span></div>
-        <div><span>UTF-8</span><span>{ } Luau</span><span class="hide-small">⌁ Roblox development</span></div>
-      </footer>
-    </div>
-
-    <noscript>This portfolio requires JavaScript for its tabs.</noscript>
+  <body>
+    <div class="grid"></div>
+    <nav><div class="brand">notnyxzs</div><div class="navlinks"><a class="navlink" href="#about">About me</a><a class="navlink" href="#experiences">My Experiences</a><a class="navlink" href="#work">My Work</a><a class="navlink" href="#contact">Contact</a><button class="navlink" id="music-toggle" type="button" style="background:transparent;cursor:pointer">Turn On Music</button></div></nav>
+    <header class="hero">
+      <div class="orbit"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Roblox Developer / Creator</p>
+        <h1>notnyxzs<span>builds worlds.</span></h1>
+        <p class="intro">Roblox development with a focus on engaging gameplay, polished systems, and experiences players remember.</p>
+        <div class="pills"><span class="pill visit">3M+ Visits</span><span class="pill">Developer Portfolio</span></div>
+      </div>
+      <a class="scrollcue" href="#about">Scroll to explore</a>
+    </header>
+    <main id="about">
+      <section class="about">
+        <div><div class="section-tag">About Me</div><h2>Built for players.<br/><i>Made to last.</i></h2></div>
+        <div><p class="about-copy">Hey, I’m <b>notnyxzs</b> — a Roblox developer who turns ideas into engaging player experiences.</p><p class="note">With over 3 million visits, I bring a player-first mindset to development. I care about responsive gameplay, thoughtful scripting, and the polish that makes an experience feel complete.</p><div class="skills"><span class="skill">Roblox Studio</span><span class="skill">Game Design</span><span class="skill">Scripting</span></div><p style="margin-top:30px"><a class="navlink" href="https://www.roblox.com/users/7596754723/profile" target="_blank" rel="noopener noreferrer">View my Roblox profile</a></p></div>
+      </section>
+      <section class="experiences" id="experiences"><div class="section-tag">Portfolio</div><h2>My Experiences</h2><div class="experience-card"><span class="section-tag">Former Developer</span><p style="margin-top:12px;color:inherit"><strong>San Francisco Police Department</strong></p><p>A police roleplay game featuring elite divisions. Step into the department and experience it for yourself.</p><p><a class="navlink" href="https://www.roblox.com/games/115065697445744/Police-Roleplay" target="_blank" rel="noopener noreferrer">Play on Roblox</a></p></div><div class="experience-card"><span class="section-tag">Current Studio</span><p style="margin-top:12px;color:inherit"><strong>Blue Exchange</strong></p><p>A studio creating experiences on Roblox.</p><p><a class="navlink" href="https://discord.gg/JATy4aTc4m" target="_blank" rel="noopener noreferrer">Join the Discord</a></p></div></section>
+      <section class="experiences" id="work"><div class="section-tag">Projects</div><h2>My Work</h2><div class="experience-card" style="max-width:none;display:flex;flex-wrap:wrap;gap:30px;align-items:center"><img src="anti-cheat.png" alt="Roblox Studio anti-cheat kick message for speed or flying" style="width:100%;max-width:550px;flex:1 1 320px;border-radius:9px"><div style="flex:1 1 240px"><span class="section-tag">Scripting</span><h3 style="font-size:26px;margin:12px 0">Anti-Cheat</h3><p>An anti-cheat system that detects speed or flying exploits and removes the player from the experience.</p></div></div><div class="experience-card" style="max-width:none;display:flex;flex-wrap:wrap;gap:30px;align-items:center"><img src="r6-forcer.png" alt="R6 character in Roblox Studio" style="width:100%;max-width:550px;flex:1 1 320px;border-radius:9px"><div style="flex:1 1 240px"><span class="section-tag">Scripting</span><h3 style="font-size:26px;margin:12px 0">R6 Forcer</h3><p>A character system that makes players use the classic R6 avatar rig.</p></div></div></section>
+      <section class="experiences" aria-label="More work" style="padding-top:0"><div class="experience-card" style="max-width:none;display:flex;flex-wrap:wrap;gap:30px;align-items:center"><img src="nametags.png" alt="Roblox character with a name, role and icons displayed overhead" style="width:100%;max-width:550px;flex:1 1 320px;border-radius:9px"><div style="flex:1 1 240px"><span class="section-tag">Scripting</span><h3 style="font-size:26px;margin:12px 0">Nametags</h3><p>Overhead nametags that display a player's name, role, and icons in the experience.</p></div></div></section>
+      <section class="experiences" aria-label="Store UI project" style="padding-top:0"><div class="experience-card" style="max-width:none;display:flex;flex-wrap:wrap;gap:30px;align-items:center"><img src="store-ui.png" alt="Roblox store interface with featured, ranks, guns and tools categories" style="width:100%;max-width:550px;flex:1 1 320px;border-radius:9px"><div style="flex:1 1 240px"><span class="section-tag">UI Design</span><h3 style="font-size:26px;margin:12px 0">Store UI</h3><p>An in-game store interface with categories for featured items, ranks, weapons, and tools.</p></div></div></section>
+      <section class="experiences" id="contact"><div class="section-tag">Contact</div><h2>Work With Me</h2><p class="note">Have a project in mind? Share your email and tell me what you need.</p><form id="contact-form" action="https://formspree.io/f/xeagwpne" method="POST" class="experience-card" style="max-width:700px;display:grid;gap:18px"><label for="contact-email">Your email</label><input id="contact-email" name="email" type="email" required placeholder="you@example.com" style="width:100%;padding:14px;border:1px solid #ffffff30;border-radius:8px;background:#0b0b10;color:white;font:inherit"><label for="contact-reason">Reason for contacting</label><textarea id="contact-reason" name="message" required rows="5" placeholder="Tell me about your project..." style="width:100%;padding:14px;border:1px solid #ffffff30;border-radius:8px;background:#0b0b10;color:white;font:inherit;resize:vertical"></textarea><button type="submit" class="navlink" style="cursor:pointer;background:#bea8ff;color:#171020;border:0;justify-self:start">Submit</button><p id="contact-status" role="status" aria-live="polite" style="margin:0;font-size:14px"></p></form></section>
+    </main>
+    <audio id="background-music" src="music.mp3" loop autoplay preload="none"></audio><script>const music=document.getElementById('background-music'), toggle=document.getElementById('music-toggle'); music.volume=.35; function updateMusic(){toggle.textContent=music.paused?'Turn On Music':'Shut Off Music';toggle.setAttribute('aria-pressed',String(!music.paused))} toggle.addEventListener('click',()=>{if(music.paused){music.play().catch(updateMusic)}else{music.pause()} }); music.addEventListener('play',updateMusic);music.addEventListener('pause',updateMusic);music.play().catch(updateMusic);updateMusic();const form=document.getElementById('contact-form'),status=document.getElementById('contact-status'),button=form.querySelector('button');let lastSent=0;try{lastSent=Number(localStorage.getItem('inquiryLastSent'))||0}catch{}let timer;function cooldown(){const seconds=Math.ceil((lastSent+60000-Date.now())/1000);if(seconds>0){button.disabled=true;button.textContent='Wait '+seconds+'s';timer=setTimeout(cooldown,1000)}else{button.disabled=false;button.textContent='Submit'}}cooldown();form.addEventListener('submit',async e=>{e.preventDefault();if(Date.now()<lastSent+60000){cooldown();return}button.disabled=true;status.textContent='Sending...';try{const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});if(!response.ok)throw new Error('Submission failed');lastSent=Date.now();try{localStorage.setItem('inquiryLastSent',String(lastSent))}catch{}form.reset();status.textContent='Thanks! Your inquiry was sent.';clearTimeout(timer);cooldown()}catch{status.textContent='Could not send your inquiry. Please try again.';button.disabled=false}});</script>
+    <footer class="footer"><span>© 2026 notnyxzs</span><span>ROBLOX DEVELOPER</span></footer>
   </body>
 </html>
